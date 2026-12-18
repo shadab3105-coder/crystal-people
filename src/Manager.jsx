@@ -7,7 +7,7 @@ const thisMonth = new Date().toISOString().slice(0, 7); // e.g. 2026-12
 const scoreOptions = [1, 2, 3, 4, 5];
 
 const card = "my-4 rounded-xl bg-white p-5 shadow";
-const field = "mb-3 mt-1 w-full rounded-lg border border-gray-300 p-2.5 focus:outline-none focus:ring-2 focus:ring-indigo-400";
+const field = "mb-3 mt-1 w-full rounded-lg border border-gray-300 p-2.5 focus:outline-none focus:ring-2 focus:ring-blue-400";
 const label = "block flex-1 text-sm text-gray-700";
 
 export default function Manager() {
@@ -90,10 +90,10 @@ export default function Manager() {
 
           <div className="flex gap-3">
             <button type="button" onClick={useAI} disabled={aiLoading}
-              className="rounded-lg bg-indigo-50 px-4 py-2.5 text-indigo-600 hover:bg-indigo-100 disabled:opacity-60">
+              className="rounded-lg bg-blue-50 px-4 py-2.5 text-blue-600 hover:bg-blue-100 disabled:opacity-60">
               {aiLoading ? "Writing..." : "✨ AI: Draft feedback"}
             </button>
-            <button type="submit" className="rounded-lg bg-indigo-600 px-4 py-2.5 text-white hover:bg-indigo-700">
+            <button type="submit" className="rounded-lg bg-blue-600 px-4 py-2.5 text-white hover:bg-blue-700">
               Submit review
             </button>
           </div>

@@ -7,16 +7,16 @@ const names = [
 export const employees = names.map((n) => ({
   id: n.toLowerCase(),
   name: n,
-  username: n.toLowerCase(),
-  password: "pass123",
+   username: `${n.toLowerCase()}@crystalpeople.com`,
+  password: "Employee123",
   role: "employee",
 }));
 
 export const manager = {
   id: "manager",
   name: "Manager",
-  username: "manager",
-  password: "admin123",
+    username: "admin@crystalpeople.com",
+  password: "Admin123",
   role: "manager",
 };
 
